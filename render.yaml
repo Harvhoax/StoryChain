@@ -1,0 +1,12 @@
+services:
+  # Frontend Web Service
+  - type: web
+    name: storychain-frontend
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm run build:production
+    startCommand: npm run start:production
+    envVars:
+      - key: NODE_VERSION
+        value: 18.17.0
